@@ -2,8 +2,8 @@ Options and parameters
 ======================
 # Mapping options
 ## Alignment properties
-- [How to define maximum intron size?](#how-to-define-maximum-intron-size)
-- [What is the best value of `--alignIntronMax` for a particular species?](#what-is-the-best-value-of-alignIntronMax-for-a-particular-species)
+- [How to define maximum intron size?](#q-how-to-define-maximum-intron-size)
+- [What is the best value of `--alignIntronMax` for a particular species?](#q-what-is-the-best-value-of---alignIntronMax-for-a-particular-species)
 
 ***
 
