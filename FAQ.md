@@ -3,7 +3,7 @@
 # Output
 ## SAM tags
 ### Variation and WASP
-- [What is the meaning of vW:i:<N> tags for WASP filtering?](####What-is-the-meaning-of-vWiN-tags-for-WASP-filtering?)
+- [What is the meaning of vW:i:<N> tags for WASP filtering?](#what-is-the-meaning-of-vwin-tags-for-wasp-filtering)
 
 # Output
 ## SAM tags# Output
