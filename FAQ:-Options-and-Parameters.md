@@ -1,5 +1,3 @@
-Options and parameters
-======================
 # Mapping options
 ## Alignment properties
 - [How to define maximum intron size?](#q-how-to-define-maximum-intron-size)
