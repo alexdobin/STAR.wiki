@@ -1,6 +1,6 @@
 # SAM tags
 ## Read group
-- [Picard is complaining about missing read group tags.](#picard-is-complaining-about-missing-read-group-tags)
+- [Picard is complaining about missing read group tags.](#q-picard-is-complaining-about-missing-read-group-tags)
 ## Variation and WASP
 - [What is the meaning of vW:i:N tags for WASP filtering?](#q-what-is-the-meaning-of-vwin-tags-for-wasp-filtering)
 
